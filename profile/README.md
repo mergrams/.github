@@ -78,15 +78,14 @@ No signup required. Use these standalone tools anytime:
 
 | Tool | What it does |
 |---|---|
-| [PDF Compressor](https://mergram.com/tools/compress-pdf) | Reduce PDF file size |
-| [PDF Merger](https://mergram.com/tools/merge-pdf) | Combine multiple PDFs into one |
-| [PDF Splitter](https://mergram.com/tools/split-pdf) | Split a PDF into individual pages |
-| [Page Numbers](https://mergram.com/tools/page-numbers) | Add page numbers to any PDF |
+| [PDF Compressor](https://mergram.com/tools/pdf-compressor) | Reduce PDF file size |
+| [PDF Merger / Splitter](https://mergram.com/tools/pdf-merger-splitter) | Combine multiple PDFs or split into individual pages |
+| [Page Numbers](https://mergram.com/tools/pdf-page-numbers) | Add page numbers to any PDF |
 | [PDF to Images](https://mergram.com/tools/pdf-to-images) | Convert PDF pages to PNG or JPEG |
 | [Images to PDF](https://mergram.com/tools/images-to-pdf) | Combine images into a PDF |
-| [QR Code Generator](https://mergram.com/tools/qr-code) | Generate QR codes as PDF |
+| [QR Code Generator](https://mergram.com/tools/qr-code-generator) | Generate QR codes as PDF |
 | [Spreadsheet Viewer](https://mergram.com/tools/spreadsheet-viewer) | View Excel and CSV files online |
-| [PDF Form Repair](https://mergram.com/tools/repair-pdf-form) | Detect and fix broken PDF form fields |
+| [PDF Form Repair](https://mergram.com/tools/pdf-form-repair) | Detect and fix broken PDF form fields |
 
 ---
 
@@ -100,7 +99,7 @@ Deploy Mergram on your own infrastructure. No external billing dependencies, no 
 - **License-based** — One-time JWT license key, no phone-home, no telemetry
 - **Docker deployment** — Single `docker compose up` to get running
 
-[Enterprise deployment guide →](https://github.com/mergram/mergram/blob/main/docs/ENTERPRISE.md)
+[**Learn about Enterprise →**](https://mergram.com/enterprise)
 
 ---
 
@@ -113,7 +112,7 @@ Automate document generation with the REST API:
 - Upload templates and data via API
 - Poll job status and download results
 
-[API documentation →](https://mergram.com/docs/api)
+[**API documentation →**](https://mergram.com/documentation/api-reference)
 
 ---
 
